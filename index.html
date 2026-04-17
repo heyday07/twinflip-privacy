@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보처리방침 - Twinflip</title>
+<style>
+  body { font-family: 'Noto Sans KR', 'Noto Sans JP', -apple-system, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.8; color: #333; }
+  h1 { font-size: 24px; border-bottom: 2px solid #3A516D; padding-bottom: 10px; color: #1F2A38; }
+  h2 { font-size: 18px; margin-top: 30px; color: #3A516D; }
+  h3 { font-size: 15px; margin-top: 20px; color: #5B7A9B; }
+  p, li { font-size: 14px; }
+  ul { padding-left: 20px; }
+  .date { color: #666; font-size: 13px; }
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+  .lang-buttons { text-align: center; margin-bottom: 24px; }
+  .lang-btn { padding: 8px 20px; margin: 0 4px; border: 2px solid #3A516D; background: #fff; color: #3A516D; border-radius: 20px; cursor: pointer; font-size: 14px; font-weight: 600; transition: all 0.2s; }
+  .lang-btn.active { background: #3A516D; color: #fff; }
+  .lang-btn:hover { background: #3A516D; color: #fff; }
+</style>
+</head>
+<body>
+
+<div class="lang-buttons">
+  <button class="lang-btn active" onclick="switchLang('ko')">한국어</button>
+  <button class="lang-btn" onclick="switchLang('en')">English</button>
+  <button class="lang-btn" onclick="switchLang('ja')">日本語</button>
+</div>
+
+<!-- 한국어 -->
+<div id="lang-ko" class="lang-section active">
+
+<h1>개인정보처리방침</h1>
+<p class="date">시행일: 2026년 4월 17일</p>
+
+<p><strong>Twinflip</strong>(이하 "본 앱")은 RedMoon Studio (TEAMSTAR13)(이하 "개발자")가 제공하는 메모리 카드 매칭 퍼즐 게임입니다. 개발자는 이용자의 개인정보를 중요하게 생각하며, 본 개인정보처리방침을 통해 수집하는 정보와 이용 목적을 안내합니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+
+<h3>1-1. 자동 수집 정보</h3>
+<ul>
+  <li><strong>익명 식별자(UID)</strong>: Firebase Anonymous Authentication을 통해 생성되는 익명 고유 식별자입니다. 이메일, 비밀번호 등 개인 식별 정보는 수집하지 않습니다.</li>
+  <li><strong>광고 식별자</strong>: Google AdMob 광고 서비스 제공을 위해 기기의 광고 식별자(GAID)가 수집될 수 있습니다. 이는 Google의 개인정보처리방침에 따라 처리됩니다.</li>
+  <li><strong>기기 정보 및 사용 통계</strong>: Firebase Analytics가 앱 사용 패턴, 기기 모델명, OS 버전, 언어 설정 등을 익명으로 수집합니다.</li>
+  <li><strong>크래시 리포트</strong>: 앱 비정상 종료 시 Firebase Crashlytics가 스택 트레이스, 기기 상태 등을 수집합니다.</li>
+</ul>
+
+<h3>1-2. 이용자 입력 정보</h3>
+<ul>
+  <li><strong>플레이어 닉네임</strong>: 리더보드에 표시할 닉네임을 이용자가 직접 설정합니다. 실명이 아닌 임의의 이름을 사용할 수 있습니다.</li>
+</ul>
+
+<h3>1-3. 게임 데이터</h3>
+<ul>
+  <li><strong>리더보드 데이터</strong>: 데일리 챌린지 및 타임어택 모드의 점수, 기록 시간, 매칭 수, 최대 콤보, 닉네임이 Firebase Firestore에 저장되어 글로벌 리더보드에 표시됩니다.</li>
+  <li><strong>로컬 게임 데이터</strong>: 스테이지 클리어 기록, 획득 코인/아이템/스킨, 업적, 설정 등은 기기 내부(SharedPreferences)에만 저장되며 외부 서버로 전송되지 않습니다.</li>
+</ul>
+
+<h2>2. 정보 이용 목적</h2>
+<ul>
+  <li>글로벌 리더보드 서비스 제공 (데일리 챌린지·타임어택 순위 표시)</li>
+  <li>게임 진행 상황 저장 및 복원</li>
+  <li>광고 서비스 제공 (Google AdMob)</li>
+  <li>인앱 구매 처리 (Google Play 결제) — 광고 제거, 코인 구매 등</li>
+  <li>앱 안정성 및 품질 개선 (크래시 분석, 사용 통계)</li>
+</ul>
+
+<h2>3. 정보의 제3자 제공</h2>
+<p>개발자는 이용자의 정보를 제3자에게 판매하거나 공유하지 않습니다. 다만, 다음의 경우 제3자 서비스를 통해 정보가 처리될 수 있습니다:</p>
+<ul>
+  <li><strong>Google Firebase</strong>: 익명 인증, 리더보드 저장, 통계, 크래시 리포트 (<a href="https://firebase.google.com/support/privacy" target="_blank">Firebase 개인정보처리방침</a>)</li>
+  <li><strong>Google AdMob</strong>: 광고 제공 (<a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>)</li>
+  <li><strong>Google Play</strong>: 인앱 구매 결제 처리 (결제 정보는 Google Play에 의해 처리되며, 개발자는 결제 정보에 접근하지 않습니다)</li>
+</ul>
+
+<h2>4. 정보의 보관 및 삭제</h2>
+<ul>
+  <li><strong>리더보드 데이터</strong>: 서비스 운영 기간 동안 보관됩니다. 데일리 챌린지 기록은 해당 날짜의 리더보드에만 표시됩니다.</li>
+  <li><strong>로컬 데이터</strong>: 앱 삭제 시 기기에서 자동으로 삭제됩니다.</li>
+  <li><strong>데이터 삭제 요청</strong>: 서버(Firestore)에 저장된 본인 데이터의 삭제를 원하시면 아래 연락처로 요청해 주세요.</li>
+</ul>
+
+<h2>5. 아동의 개인정보 보호</h2>
+<p>본 앱은 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 만 14세 미만 아동의 정보가 수집된 사실을 알게 된 경우, 해당 정보를 즉시 삭제합니다.</p>
+
+<h2>6. 이용자의 권리</h2>
+<ul>
+  <li>리더보드 닉네임은 앱 내 설정에서 언제든지 변경할 수 있습니다.</li>
+  <li>기기 설정에서 광고 식별자를 재설정하거나 맞춤형 광고를 차단할 수 있습니다.</li>
+  <li>앱을 삭제하면 기기에 저장된 모든 로컬 데이터가 삭제됩니다.</li>
+  <li>서버에 저장된 본인 데이터의 삭제를 요청할 수 있습니다.</li>
+  <li>기기 교체 또는 재설치 시 Google Play 계정 기반으로 구매 내역을 복원할 수 있습니다.</li>
+</ul>
+
+<h2>7. 권한 사용</h2>
+<p>본 앱은 사용자에게 특별한 Android 권한을 요청하지 않습니다. 카메라/위치/연락처/저장소 등 민감한 권한은 전혀 사용하지 않습니다. 인터넷 연결은 광고 및 랭킹 기능을 위해 시스템에서 자동 허용됩니다.</p>
+
+<h2>8. 개인정보처리방침의 변경</h2>
+<p>본 방침이 변경되는 경우, 앱 업데이트 또는 본 페이지를 통해 변경 사항을 고지합니다.</p>
+
+<h2>9. 개인정보 침해 구제</h2>
+<p>개인정보 침해에 대한 상담이 필요한 경우 아래 기관에 문의하실 수 있습니다.</p>
+<ul>
+  <li>개인정보분쟁조정위원회: 1833-6972 (<a href="https://www.kopico.go.kr" target="_blank">www.kopico.go.kr</a>)</li>
+  <li>한국인터넷진흥원 개인정보침해신고센터: 118 (<a href="https://privacy.kisa.or.kr" target="_blank">privacy.kisa.or.kr</a>)</li>
+</ul>
+
+<h2>10. 연락처</h2>
+<p>개인정보 관련 문의사항은 아래로 연락해 주세요.</p>
+<ul>
+  <li><strong>개발사</strong>: RedMoon Studio (TEAMSTAR13)</li>
+  <li><strong>이메일</strong>: <a href="mailto:teamstar13000@gmail.com">teamstar13000@gmail.com</a></li>
+</ul>
+
+</div>
+
+<!-- English -->
+<div id="lang-en" class="lang-section">
+
+<h1>Privacy Policy</h1>
+<p class="date">Effective Date: April 17, 2026</p>
+
+<p><strong>Twinflip</strong> ("the App") is a memory card matching puzzle game provided by RedMoon Studio (TEAMSTAR13) ("the Developer"). This Privacy Policy explains what information is collected and how it is used.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1-1. Automatically Collected Information</h3>
+<ul>
+  <li><strong>Anonymous Identifier (UID)</strong>: Generated through Firebase Anonymous Authentication. No personally identifiable information such as email or password is collected.</li>
+  <li><strong>Advertising Identifier</strong>: Your device's advertising ID (GAID) may be collected for Google AdMob ad services, processed according to Google's Privacy Policy.</li>
+  <li><strong>Device Info and Usage Statistics</strong>: Firebase Analytics anonymously collects app usage patterns, device model, OS version, and language settings.</li>
+  <li><strong>Crash Reports</strong>: Firebase Crashlytics collects stack traces and device state when the app crashes.</li>
+</ul>
+
+<h3>1-2. User-Provided Information</h3>
+<ul>
+  <li><strong>Player Nickname</strong>: A nickname you set for display on the leaderboard. You may use any name of your choosing.</li>
+</ul>
+
+<h3>1-3. Game Data</h3>
+<ul>
+  <li><strong>Leaderboard Data</strong>: Scores, completion times, match counts, max combos, and nicknames from Daily Challenge and Time Attack modes are stored in Firebase Firestore for the global leaderboard.</li>
+  <li><strong>Local Game Data</strong>: Stage clear records, earned coins/items/skins, achievements, and settings are stored locally on your device (SharedPreferences) only and are not transmitted to external servers.</li>
+</ul>
+
+<h2>2. How We Use Information</h2>
+<ul>
+  <li>Providing global leaderboard services (Daily Challenge and Time Attack rankings)</li>
+  <li>Saving and restoring game progress</li>
+  <li>Serving advertisements (Google AdMob)</li>
+  <li>Processing in-app purchases (Google Play Billing) — e.g., ad removal, coin purchases</li>
+  <li>Improving app stability and quality (crash analysis, usage statistics)</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+<p>We do not sell or share your information with third parties. However, the following third-party services may process data:</p>
+<ul>
+  <li><strong>Google Firebase</strong>: Anonymous authentication, leaderboard storage, usage statistics, crash reports (<a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>)</li>
+  <li><strong>Google AdMob</strong>: Ad delivery (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>)</li>
+  <li><strong>Google Play</strong>: In-app purchase processing (payment information is handled by Google Play; the Developer does not access payment details)</li>
+</ul>
+
+<h2>4. Data Retention and Deletion</h2>
+<ul>
+  <li><strong>Leaderboard Data</strong>: Retained during the service period. Daily Challenge records are only displayed on the leaderboard for their respective date.</li>
+  <li><strong>Local Data</strong>: Automatically deleted when the app is uninstalled.</li>
+  <li><strong>Deletion Requests</strong>: To request deletion of your data stored on our servers (Firestore), please contact us using the information below.</li>
+</ul>
+
+<h2>5. Children's Privacy</h2>
+<p>The App does not knowingly collect personal information from children under 14. If we become aware that such information has been collected, we will promptly delete it.</p>
+
+<h2>6. Your Rights</h2>
+<ul>
+  <li>You can change your leaderboard nickname at any time in the app settings.</li>
+  <li>You can reset your advertising identifier or opt out of personalized ads in your device settings.</li>
+  <li>Uninstalling the app deletes all locally stored data.</li>
+  <li>You may request deletion of server-stored data.</li>
+  <li>Purchase history can be restored on a new device or after reinstallation, based on your Google Play account.</li>
+</ul>
+
+<h2>7. Permissions</h2>
+<p>The App does not request any special Android permissions. The App does not use any sensitive permissions such as camera, location, contacts, or storage. Internet access is automatically granted by the system for ads and leaderboard features.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>Any changes to this policy will be communicated through app updates or this page.</p>
+
+<h2>9. Contact</h2>
+<p>For privacy-related inquiries, please contact us at:</p>
+<ul>
+  <li><strong>Developer</strong>: RedMoon Studio (TEAMSTAR13)</li>
+  <li><strong>Email</strong>: <a href="mailto:teamstar13000@gmail.com">teamstar13000@gmail.com</a></li>
+</ul>
+
+</div>
+
+<!-- 日本語 -->
+<div id="lang-ja" class="lang-section">
+
+<h1>プライバシーポリシー</h1>
+<p class="date">施行日: 2026年4月17日</p>
+
+<p><strong>Twinflip</strong>（以下「本アプリ」）は、RedMoon Studio (TEAMSTAR13)（以下「開発者」）が提供するメモリーカードマッチングパズルゲームです。開発者はユーザーの個人情報を大切に考え、本プライバシーポリシーを通じて収集する情報とその利用目的をご案内いたします。</p>
+
+<h2>1. 収集する情報</h2>
+
+<h3>1-1. 自動収集情報</h3>
+<ul>
+  <li><strong>匿名識別子（UID）</strong>: Firebase Anonymous Authenticationにより生成される匿名の固有識別子です。メールアドレス、パスワードなどの個人を特定できる情報は収集しません。</li>
+  <li><strong>広告識別子</strong>: Google AdMob広告サービスの提供のため、端末の広告識別子（GAID）が収集される場合があります。これはGoogleのプライバシーポリシーに従い処理されます。</li>
+  <li><strong>端末情報および利用統計</strong>: Firebase Analyticsがアプリの使用パターン、端末モデル、OSバージョン、言語設定などを匿名で収集します。</li>
+  <li><strong>クラッシュレポート</strong>: アプリの異常終了時にFirebase Crashlyticsがスタックトレース、端末状態などを収集します。</li>
+</ul>
+
+<h3>1-2. ユーザー入力情報</h3>
+<ul>
+  <li><strong>プレイヤーニックネーム</strong>: リーダーボードに表示するニックネームをユーザーが設定します。実名ではなく任意の名前を使用できます。</li>
+</ul>
+
+<h3>1-3. ゲームデータ</h3>
+<ul>
+  <li><strong>リーダーボードデータ</strong>: デイリーチャレンジおよびタイムアタックモードのスコア、記録時間、マッチ数、最大コンボ、ニックネームがFirebase Firestoreに保存され、グローバルリーダーボードに表示されます。</li>
+  <li><strong>ローカルゲームデータ</strong>: ステージクリア記録、獲得したコイン/アイテム/スキン、実績、設定などは端末内部（SharedPreferences）にのみ保存され、外部サーバーには送信されません。</li>
+</ul>
+
+<h2>2. 情報の利用目的</h2>
+<ul>
+  <li>グローバルリーダーボードサービスの提供（デイリーチャレンジ・タイムアタックランキング表示）</li>
+  <li>ゲーム進行状況の保存および復元</li>
+  <li>広告サービスの提供（Google AdMob）</li>
+  <li>アプリ内課金の処理（Google Play決済）— 広告削除、コイン購入など</li>
+  <li>アプリの安定性および品質改善（クラッシュ分析、利用統計）</li>
+</ul>
+
+<h2>3. 第三者への情報提供</h2>
+<p>開発者はユーザーの情報を第三者に販売または共有しません。ただし、以下の第三者サービスを通じて情報が処理される場合があります：</p>
+<ul>
+  <li><strong>Google Firebase</strong>: 匿名認証、リーダーボード保存、利用統計、クラッシュレポート（<a href="https://firebase.google.com/support/privacy" target="_blank">Firebaseプライバシーポリシー</a>）</li>
+  <li><strong>Google AdMob</strong>: 広告配信（<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>）</li>
+  <li><strong>Google Play</strong>: アプリ内課金の決済処理（決済情報はGoogle Playによって処理され、開発者は決済情報にアクセスしません）</li>
+</ul>
+
+<h2>4. 情報の保管および削除</h2>
+<ul>
+  <li><strong>リーダーボードデータ</strong>: サービス運営期間中保管されます。デイリーチャレンジの記録は該当日付のリーダーボードにのみ表示されます。</li>
+  <li><strong>ローカルデータ</strong>: アプリの削除時に端末から自動的に削除されます。</li>
+  <li><strong>データ削除リクエスト</strong>: サーバー（Firestore）に保存されたデータの削除をご希望の場合は、以下の連絡先までお問い合わせください。</li>
+</ul>
+
+<h2>5. 児童の個人情報保護</h2>
+<p>本アプリは14歳未満の児童の個人情報を意図的に収集しません。14歳未満の児童の情報が収集された事実が判明した場合、当該情報を直ちに削除します。</p>
+
+<h2>6. ユーザーの権利</h2>
+<ul>
+  <li>リーダーボードのニックネームはアプリ内の設定からいつでも変更できます。</li>
+  <li>端末の設定から広告識別子をリセットしたり、パーソナライズド広告をブロックできます。</li>
+  <li>アプリを削除すると、端末に保存されたすべてのローカルデータが削除されます。</li>
+  <li>サーバーに保存されたデータの削除をリクエストできます。</li>
+  <li>端末変更や再インストール時に、Google Playアカウントに基づいて購入履歴を復元できます。</li>
+</ul>
+
+<h2>7. 権限の使用</h2>
+<p>本アプリは特別なAndroid権限を要求しません。カメラ/位置情報/連絡先/ストレージなどの機微な権限は一切使用しません。インターネット接続は広告およびランキング機能のためにシステムにより自動的に許可されます。</p>
+
+<h2>8. プライバシーポリシーの変更</h2>
+<p>本ポリシーが変更される場合、アプリのアップデートまたは本ページを通じて変更内容をお知らせします。</p>
+
+<h2>9. お問い合わせ</h2>
+<p>個人情報に関するお問い合わせは以下までご連絡ください。</p>
+<ul>
+  <li><strong>開発者</strong>: RedMoon Studio (TEAMSTAR13)</li>
+  <li><strong>メール</strong>: <a href="mailto:teamstar13000@gmail.com">teamstar13000@gmail.com</a></li>
+</ul>
+
+</div>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
+}
+</script>
+
+</body>
+</html>
