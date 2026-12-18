@@ -32,7 +32,7 @@
 <div id="lang-ko" class="lang-section active">
 
 <h1>개인정보처리방침</h1>
-<p class="date">시행일: 2026년 4월 17일</p>
+<p class="date">시행일: 2026년 12월 18일 (최초 시행 2026년 4월 17일)</p>
 
 <p><strong>Twinflip</strong>(이하 "본 앱")은 RedMoon Studio (TEAMSTAR13)(이하 "개발자")가 제공하는 메모리 카드 매칭 퍼즐 게임입니다. 개발자는 이용자의 개인정보를 중요하게 생각하며, 본 개인정보처리방침을 통해 수집하는 정보와 이용 목적을 안내합니다.</p>
 
@@ -41,7 +41,7 @@
 <h3>1-1. 자동 수집 정보</h3>
 <ul>
   <li><strong>익명 식별자(UID)</strong>: Firebase Anonymous Authentication을 통해 생성되는 익명 고유 식별자입니다. 이메일, 비밀번호 등 개인 식별 정보는 수집하지 않습니다.</li>
-  <li><strong>광고 식별자</strong>: Google AdMob 광고 서비스 제공을 위해 기기의 광고 식별자(GAID)가 수집될 수 있습니다. 이는 Google의 개인정보처리방침에 따라 처리됩니다.</li>
+  <li><strong>광고 식별자</strong>: Google AdMob 광고 서비스 제공을 위해 기기의 광고 식별자(Android: GAID)가 수집될 수 있습니다. 이는 Google의 개인정보처리방침에 따라 처리됩니다.<br><strong>iOS:</strong> 앱은 광고 추적 허용 여부를 먼저 묻습니다(App Tracking Transparency). 허용하신 경우에만 광고 식별자(IDFA)가 맞춤형 광고와 광고 성과 측정에 사용되며, 거부하셔도 앱의 모든 기능을 그대로 이용할 수 있습니다. 기기 설정 › 개인정보 보호 › 추적에서 언제든 바꿀 수 있습니다.</li>
   <li><strong>기기 정보 및 사용 통계</strong>: Firebase Analytics가 앱 사용 패턴, 기기 모델명, OS 버전, 언어 설정 등을 익명으로 수집합니다.</li>
   <li><strong>크래시 리포트</strong>: 앱 비정상 종료 시 Firebase Crashlytics가 스택 트레이스, 기기 상태 등을 수집합니다.</li>
 </ul>
@@ -53,13 +53,13 @@
 
 <h3>1-3. 게임 데이터</h3>
 <ul>
-  <li><strong>리더보드 데이터</strong>: 데일리 챌린지 및 타임어택 모드의 점수, 기록 시간, 매칭 수, 최대 콤보, 닉네임이 Firebase Firestore에 저장되어 글로벌 리더보드에 표시됩니다.</li>
+  <li><strong>리더보드 데이터</strong>: 데일리 챌린지(점수·기록 시간·실수 수·최대 콤보·보드 크기), 타임어택(점수·매칭 수·클리어 보드 수·최대 콤보), 클래식 모드(획득한 별 총수), 무한 모드(도달 라운드·점수)의 기록이 이용자가 정한 닉네임, 익명 식별자와 함께 Google Firebase(Cloud Firestore)에 저장되어 다른 이용자에게 공개됩니다.</li>
   <li><strong>로컬 게임 데이터</strong>: 스테이지 클리어 기록, 획득 코인/아이템/스킨, 업적, 설정 등은 기기 내부(SharedPreferences)에만 저장되며 외부 서버로 전송되지 않습니다.</li>
 </ul>
 
 <h2>2. 정보 이용 목적</h2>
 <ul>
-  <li>글로벌 리더보드 서비스 제공 (데일리 챌린지·타임어택 순위 표시)</li>
+  <li>글로벌 리더보드 서비스 제공 (데일리 챌린지·타임어택·클래식·무한 모드 순위 표시)</li>
   <li>게임 진행 상황 저장 및 복원</li>
   <li>광고 서비스 제공 (Google AdMob)</li>
   <li>인앱 구매 처리 (Google Play 결제) — 광고 제거, 코인 구매 등</li>
@@ -94,10 +94,15 @@
 </ul>
 
 <h2>7. 권한 사용</h2>
-<p>본 앱은 사용자에게 특별한 Android 권한을 요청하지 않습니다. 카메라/위치/연락처/저장소 등 민감한 권한은 전혀 사용하지 않습니다. 인터넷 연결은 광고 및 랭킹 기능을 위해 시스템에서 자동 허용됩니다.</p>
+<p><strong>알림:</strong> 데일리 챌린지 리마인더(매일 저녁 7시)와 연속 기록 경고를 보내기 위해 알림 권한을 요청합니다(Android 13 이상, iOS). 알림은 기기 안에서만 예약되며 서버로 아무것도 보내지 않습니다. 거부하셔도 게임 이용에는 영향이 없고, 기기 설정에서 언제든 끌 수 있습니다. 기기를 다시 켠 뒤에도 예약한 알림이 유지되도록 부팅 완료 신호를 받습니다(Android).</p>
+<p>iOS에서는 광고 추적 허용 여부도 묻습니다(1-1 참고). 카메라/위치/연락처/저장소 등 민감한 권한은 전혀 사용하지 않습니다. 인터넷 연결은 광고 및 랭킹 기능을 위해 시스템에서 자동 허용됩니다.</p>
 
 <h2>8. 개인정보처리방침의 변경</h2>
 <p>본 방침이 변경되는 경우, 앱 업데이트 또는 본 페이지를 통해 변경 사항을 고지합니다.</p>
+<ul>
+  <li>2026년 12월 18일: iOS 광고 추적 허용(ATT) 안내, 알림 권한, 리더보드 기록 항목(클래식·무한 모드) 추가</li>
+  <li>2026년 4월 17일: 최초 시행</li>
+</ul>
 
 <h2>9. 개인정보 침해 구제</h2>
 <p>개인정보 침해에 대한 상담이 필요한 경우 아래 기관에 문의하실 수 있습니다.</p>
@@ -119,7 +124,7 @@
 <div id="lang-en" class="lang-section">
 
 <h1>Privacy Policy</h1>
-<p class="date">Effective Date: April 17, 2026</p>
+<p class="date">Effective Date: December 18, 2026 (first effective April 17, 2026)</p>
 
 <p><strong>Twinflip</strong> ("the App") is a memory card matching puzzle game provided by RedMoon Studio (TEAMSTAR13) ("the Developer"). This Privacy Policy explains what information is collected and how it is used.</p>
 
@@ -128,7 +133,7 @@
 <h3>1-1. Automatically Collected Information</h3>
 <ul>
   <li><strong>Anonymous Identifier (UID)</strong>: Generated through Firebase Anonymous Authentication. No personally identifiable information such as email or password is collected.</li>
-  <li><strong>Advertising Identifier</strong>: Your device's advertising ID (GAID) may be collected for Google AdMob ad services, processed according to Google's Privacy Policy.</li>
+  <li><strong>Advertising Identifier</strong>: Your device's advertising ID (Android: GAID) may be collected for Google AdMob ad services, processed according to Google's Privacy Policy.<br><strong>iOS:</strong> The app asks for your permission before tracking (App Tracking Transparency). Only if you allow it is the advertising identifier (IDFA) used for personalized ads and ad measurement. If you decline, every feature of the app still works. You can change this at any time in Settings › Privacy &amp; Security › Tracking.</li>
   <li><strong>Device Info and Usage Statistics</strong>: Firebase Analytics anonymously collects app usage patterns, device model, OS version, and language settings.</li>
   <li><strong>Crash Reports</strong>: Firebase Crashlytics collects stack traces and device state when the app crashes.</li>
 </ul>
@@ -140,13 +145,13 @@
 
 <h3>1-3. Game Data</h3>
 <ul>
-  <li><strong>Leaderboard Data</strong>: Scores, completion times, match counts, max combos, and nicknames from Daily Challenge and Time Attack modes are stored in Firebase Firestore for the global leaderboard.</li>
+  <li><strong>Leaderboard Data</strong>: Records from the Daily Challenge (score, time, mistakes, best combo, board size), Time Attack (score, matches, boards cleared, best combo), Classic mode (total stars earned) and Endless mode (round reached, score) are stored in Google Firebase (Cloud Firestore) together with the nickname you choose and an anonymous identifier, and are shown to other players.</li>
   <li><strong>Local Game Data</strong>: Stage clear records, earned coins/items/skins, achievements, and settings are stored locally on your device (SharedPreferences) only and are not transmitted to external servers.</li>
 </ul>
 
 <h2>2. How We Use Information</h2>
 <ul>
-  <li>Providing global leaderboard services (Daily Challenge and Time Attack rankings)</li>
+  <li>Providing global leaderboard services (Daily Challenge, Time Attack, Classic and Endless rankings)</li>
   <li>Saving and restoring game progress</li>
   <li>Serving advertisements (Google AdMob)</li>
   <li>Processing in-app purchases (Google Play Billing) — e.g., ad removal, coin purchases</li>
@@ -181,10 +186,15 @@
 </ul>
 
 <h2>7. Permissions</h2>
-<p>The App does not request any special Android permissions. The App does not use any sensitive permissions such as camera, location, contacts, or storage. Internet access is automatically granted by the system for ads and leaderboard features.</p>
+<p><strong>Notifications:</strong> The app asks for notification permission (Android 13 and later, iOS) to send a daily challenge reminder (7 p.m. every day) and a streak warning. Notifications are scheduled on your device only and nothing is sent to a server. Declining does not affect the game, and you can turn notifications off at any time in your device settings. To keep scheduled notifications after the device restarts, the app receives the boot-completed signal (Android).</p>
+<p>On iOS, the app also asks whether you allow ad tracking (see 1-1). The App does not use any sensitive permissions such as camera, location, contacts, or storage. Internet access is automatically granted by the system for ads and leaderboard features.</p>
 
 <h2>8. Changes to This Policy</h2>
 <p>Any changes to this policy will be communicated through app updates or this page.</p>
+<ul>
+  <li>December 18, 2026: Added iOS ad tracking (ATT), notification permission, and leaderboard records (Classic and Endless modes)</li>
+  <li>April 17, 2026: First effective</li>
+</ul>
 
 <h2>9. Contact</h2>
 <p>For privacy-related inquiries, please contact us at:</p>
@@ -199,7 +209,7 @@
 <div id="lang-ja" class="lang-section">
 
 <h1>プライバシーポリシー</h1>
-<p class="date">施行日: 2026年4月17日</p>
+<p class="date">施行日: 2026年12月18日（初回施行 2026年4月17日）</p>
 
 <p><strong>Twinflip</strong>（以下「本アプリ」）は、RedMoon Studio (TEAMSTAR13)（以下「開発者」）が提供するメモリーカードマッチングパズルゲームです。開発者はユーザーの個人情報を大切に考え、本プライバシーポリシーを通じて収集する情報とその利用目的をご案内いたします。</p>
 
@@ -208,7 +218,7 @@
 <h3>1-1. 自動収集情報</h3>
 <ul>
   <li><strong>匿名識別子（UID）</strong>: Firebase Anonymous Authenticationにより生成される匿名の固有識別子です。メールアドレス、パスワードなどの個人を特定できる情報は収集しません。</li>
-  <li><strong>広告識別子</strong>: Google AdMob広告サービスの提供のため、端末の広告識別子（GAID）が収集される場合があります。これはGoogleのプライバシーポリシーに従い処理されます。</li>
+  <li><strong>広告識別子</strong>: Google AdMob広告サービスの提供のため、端末の広告識別子（Android: GAID）が収集される場合があります。これはGoogleのプライバシーポリシーに従い処理されます。<br><strong>iOS:</strong> アプリはトラッキングの許可を事前にお尋ねします（App Tracking Transparency）。許可された場合のみ、広告識別子（IDFA）をパーソナライズ広告と広告効果の測定に使用します。許可しなくてもアプリのすべての機能をご利用いただけます。設定 › プライバシーとセキュリティ › トラッキングからいつでも変更できます。</li>
   <li><strong>端末情報および利用統計</strong>: Firebase Analyticsがアプリの使用パターン、端末モデル、OSバージョン、言語設定などを匿名で収集します。</li>
   <li><strong>クラッシュレポート</strong>: アプリの異常終了時にFirebase Crashlyticsがスタックトレース、端末状態などを収集します。</li>
 </ul>
@@ -220,13 +230,13 @@
 
 <h3>1-3. ゲームデータ</h3>
 <ul>
-  <li><strong>リーダーボードデータ</strong>: デイリーチャレンジおよびタイムアタックモードのスコア、記録時間、マッチ数、最大コンボ、ニックネームがFirebase Firestoreに保存され、グローバルリーダーボードに表示されます。</li>
+  <li><strong>リーダーボードデータ</strong>: デイリーチャレンジ（スコア・タイム・ミス数・最大コンボ・ボードの大きさ）、タイムアタック（スコア・マッチ数・クリアしたボード数・最大コンボ）、クラシックモード（獲得した星の合計）、エンドレスモード（到達ラウンド・スコア）の記録が、ご自身で設定したニックネームおよび匿名IDとともに Google Firebase（Cloud Firestore）に保存され、他のユーザーに公開されます。</li>
   <li><strong>ローカルゲームデータ</strong>: ステージクリア記録、獲得したコイン/アイテム/スキン、実績、設定などは端末内部（SharedPreferences）にのみ保存され、外部サーバーには送信されません。</li>
 </ul>
 
 <h2>2. 情報の利用目的</h2>
 <ul>
-  <li>グローバルリーダーボードサービスの提供（デイリーチャレンジ・タイムアタックランキング表示）</li>
+  <li>グローバルリーダーボードサービスの提供（デイリーチャレンジ・タイムアタック・クラシック・エンドレスのランキング表示）</li>
   <li>ゲーム進行状況の保存および復元</li>
   <li>広告サービスの提供（Google AdMob）</li>
   <li>アプリ内課金の処理（Google Play決済）— 広告削除、コイン購入など</li>
@@ -261,10 +271,15 @@
 </ul>
 
 <h2>7. 権限の使用</h2>
-<p>本アプリは特別なAndroid権限を要求しません。カメラ/位置情報/連絡先/ストレージなどの機微な権限は一切使用しません。インターネット接続は広告およびランキング機能のためにシステムにより自動的に許可されます。</p>
+<p><strong>通知:</strong> デイリーチャレンジのリマインダー（毎日午後7時）と連続記録の警告を送るため、通知の許可をお願いします（Android 13 以降・iOS）。通知は端末内でのみ予約され、サーバーには何も送信しません。許可しなくてもゲームには影響せず、端末の設定でいつでもオフにできます。端末の再起動後も予約した通知が残るよう、起動完了の通知を受け取ります（Android）。</p>
+<p>iOSではトラッキングの許可についてもお尋ねします（1-1 参照）。カメラ/位置情報/連絡先/ストレージなどの機微な権限は一切使用しません。インターネット接続は広告およびランキング機能のためにシステムにより自動的に許可されます。</p>
 
 <h2>8. プライバシーポリシーの変更</h2>
 <p>本ポリシーが変更される場合、アプリのアップデートまたは本ページを通じて変更内容をお知らせします。</p>
+<ul>
+  <li>2026年12月18日: iOSのトラッキング許可（ATT）、通知の許可、ランキング記録（クラシック・エンドレスモード）の項目を追加</li>
+  <li>2026年4月17日: 初回施行</li>
+</ul>
 
 <h2>9. お問い合わせ</h2>
 <p>個人情報に関するお問い合わせは以下までご連絡ください。</p>
